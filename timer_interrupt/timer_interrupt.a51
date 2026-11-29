@@ -35,7 +35,7 @@ mainloop:
     sjmp mainloop
     
 delay:
-    mov r0, #04H
+    mov r0, #08H
 delay_outer:
     mov r1, #0FFH
 delay_mid:
